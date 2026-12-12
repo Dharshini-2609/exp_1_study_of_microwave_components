@@ -1,5 +1,3 @@
-# exp_1_study_of_microwave_components
-
 # Experiment 1 — Study of Microwave Components and Instruments
 
 ---
